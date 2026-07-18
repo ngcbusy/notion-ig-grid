@@ -115,7 +115,7 @@ body {
 
 .post {
   position: relative;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 4 / 5; /* Instagram's standard portrait post shape. Use 1 / 1 for square, 3 / 4 for a less tall rectangle. */
   overflow: hidden;
   background: #f1f1f1;
   cursor: grab;
