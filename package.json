@@ -1,0 +1,10 @@
+{
+  "name": "notion-ig-grid",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Free custom Instagram grid preview widget powered by your Notion content calendar.",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}

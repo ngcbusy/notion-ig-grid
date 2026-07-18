@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My IG Grid Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="phone-frame">
+    <div class="profile">
+      <img class="avatar" id="avatar" src="https://placehold.co/150x150/f7c8dd/ffffff?text=%3A%29" alt="avatar" />
+      <div class="stats">
+        <div class="stat"><span id="postCount">0</span><small>posts</small></div>
+        <div class="stat"><span id="followerCount">--</span><small>followers</small></div>
+        <div class="stat"><span id="followingCount">--</span><small>following</small></div>
+      </div>
+    </div>
+
+    <div class="bio">
+      <p class="username" id="username">@yourusername</p>
+      <p class="bio-text" id="bioText">girly content, planned in advance ✨🎀</p>
+    </div>
+
+    <div class="tabs">
+      <div class="tab active">▦ Grid</div>
+    </div>
+
+    <div class="grid" id="grid">
+      <!-- posts injected here -->
+    </div>
+
+    <p class="status-line" id="statusLine">Loading your feed...</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
