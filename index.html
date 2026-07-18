@@ -11,22 +11,22 @@
 <body>
 
   <div class="phone-frame">
-    <div class="profile">
-      <img class="avatar" id="avatar" src="https://placehold.co/150x150/f7c8dd/ffffff?text=%3A%29" alt="avatar" />
+    <div class="top-row">
       <div class="stats">
-        <div class="stat"><span id="postCount">0</span><small>posts</small></div>
-        <div class="stat"><span id="followerCount">--</span><small>followers</small></div>
-        <div class="stat"><span id="followingCount">--</span><small>following</small></div>
+        <div class="stat">
+          <span class="editable" id="postCount" contenteditable="true" spellcheck="false">0</span>
+          <small>posts</small>
+        </div>
+        <div class="stat">
+          <span class="editable" id="followerCount" contenteditable="true" spellcheck="false">--</span>
+          <small>followers</small>
+        </div>
+        <div class="stat">
+          <span class="editable" id="followingCount" contenteditable="true" spellcheck="false">--</span>
+          <small>following</small>
+        </div>
       </div>
-    </div>
-
-    <div class="bio">
-      <p class="username" id="username">@yourusername</p>
-      <p class="bio-text" id="bioText">girly content, planned in advance ✨🎀</p>
-    </div>
-
-    <div class="tabs">
-      <div class="tab active">▦ Grid</div>
+      <button id="refreshBtn" class="refresh-btn" title="Refresh feed">⟳</button>
     </div>
 
     <div class="grid" id="grid">

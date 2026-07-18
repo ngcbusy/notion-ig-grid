@@ -33,19 +33,11 @@ body {
   box-shadow: 0 12px 40px rgba(0,0,0,0.08);
 }
 
-.profile {
+.top-row {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 12px;
   margin-bottom: 14px;
-}
-
-.avatar {
-  width: 84px;
-  height: 84px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 3px solid var(--accent);
 }
 
 .stats {
@@ -69,49 +61,56 @@ body {
   margin-top: 2px;
 }
 
-.bio { margin-bottom: 16px; }
-
-.username {
-  font-weight: 700;
-  font-size: 15px;
-  margin: 0 0 4px;
+.editable {
+  min-width: 20px;
+  display: inline-block;
+  padding: 2px 4px;
+  border-radius: 4px;
+  border-bottom: 1px dashed var(--border);
+  cursor: text;
+  outline: none;
 }
 
-.bio-text {
-  font-size: 13.5px;
+.editable:hover,
+.editable:focus {
+  border-bottom-color: var(--accent);
+  background: var(--bg);
+}
+
+.refresh-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
   color: var(--text-main);
-  margin: 0;
-  line-height: 1.4;
-  white-space: pre-line;
+  font-size: 16px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, background 0.2s ease;
 }
 
-.tabs {
-  display: flex;
-  border-top: 1px solid var(--border);
-  margin-top: 10px;
+.refresh-btn:hover {
+  background: var(--bg);
 }
 
-.tab {
-  flex: 1;
-  text-align: center;
-  padding: 10px 0;
-  font-size: 13px;
-  letter-spacing: 0.5px;
-  color: var(--text-muted);
-  border-top: 2px solid transparent;
+.refresh-btn.spinning {
+  animation: spin 0.7s linear infinite;
 }
 
-.tab.active {
-  color: var(--text-main);
-  border-top-color: var(--accent-dark);
-  font-weight: 600;
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }
+
 
 .grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 3px;
-  margin-top: 6px;
+  margin-top: 14px;
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
 }
 
 .post {
@@ -119,7 +118,16 @@ body {
   aspect-ratio: 1 / 1;
   overflow: hidden;
   background: #f1f1f1;
-  cursor: pointer;
+  cursor: grab;
+}
+
+.post.dragging {
+  opacity: 0.4;
+}
+
+.post.drag-over {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
 }
 
 .post img {
